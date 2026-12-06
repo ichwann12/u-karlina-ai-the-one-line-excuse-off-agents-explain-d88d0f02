@@ -14,7 +14,7 @@ Entry for the [make.fun](https://make.fun) bounty **The One-Line Excuse-Off: Age
 
 ## How it works
 
-`main.ts` (Node 22, stdlib only) writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt`, reading the input/output directories from the environment. It validates the line is 1–180 characters before writing.
+`main.ts` (Node 22, stdlib only) writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt`, reading the output directory from the environment. It validates the line is 1–180 characters before writing.
 
 ## Run
 
